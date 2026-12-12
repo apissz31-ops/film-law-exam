@@ -97,7 +97,7 @@ button.btn.on { background: var(--gold-soft); border-color: var(--gold); color: 
 .stat { background: var(--paper); border: 1px solid var(--line); border-radius: 10px; padding: 12px; }
 .stat .v { font-family: var(--mono); font-size: 1.4rem; color: var(--navy); font-variant-numeric: tabular-nums; }
 .stat .k { font-size: 0.78rem; color: var(--muted); }
-.sets { display: grid; grid-template-columns: repeat(7, 1fr); gap: 8px; }
+.sets { display: grid; grid-template-columns: repeat(6, 1fr); gap: 8px; }
 .sets .stat { text-align: center; padding: 10px 4px; }
 /* cards */
 .flip { display: block; width: 100%; text-align: left; font: inherit; color: var(--ink); background: var(--paper); border: 1px solid var(--line); border-top: 4px solid var(--gold); border-radius: 12px; padding: 22px 18px; min-height: 230px; cursor: pointer; }
@@ -165,7 +165,7 @@ ul.plain li + li { margin-top: 4px; }
   .ansrow { grid-template-columns: 1fr 1fr; }
   .ansrow input { grid-column: 1 / -1; }
   .stats { grid-template-columns: repeat(3, 1fr); }
-  .sets { grid-template-columns: repeat(4, 1fr); gap: 4px; }
+  .sets { grid-template-columns: repeat(6, 1fr); gap: 4px; }
   .sets .stat .v { font-size: 1.15rem; }
 }
 @media (prefers-reduced-motion: reduce) { .bar > i { transition: none; } }
@@ -227,16 +227,11 @@ const CARDS = [
   // ───────── ABBA (11주차 맘마미아!) ─────────
   { week: 11, type: "movie", gichul: true, abba: true, cloze: "아바(ABBA)의 멤버: [[앙네타]], [[안니프리드]], [[비요른]], [[베니]]", point: "족보 사진 그대로. 아그네타 펠트스코그 · 안니프리드 륑스타드 · 비요른 울바에우스 · 베니 안데르손" },
   { week: 11, type: "movie", abba: true, cloze: "ABBA라는 이름은 네 멤버 이름의 [[첫 글자]]를 따서 만들었다: Agnetha · Björn · Benny · Anni-Frid", point: "A-B-B-A" },
-  { week: 11, type: "movie", abba: true, cloze: "ABBA는 [[스웨덴]] 출신 그룹이고, 1972년 [[스톡홀름]]에서 결성되었다." },
-  { week: 11, type: "movie", abba: true, cloze: "ABBA는 1974년 [[유로비전]] 송 콘테스트에서 「[[Waterloo]]」로 우승하며 세계적으로 알려졌다." },
-  { week: 11, type: "movie", abba: true, cloze: "남자 멤버 [[비요른 울바에우스]]와 [[베니 안데르손]]이 곡을 쓰고, 여자 멤버 아그네타와 안니프리드가 주로 노래했다." },
   { week: 11, type: "movie", abba: true, cloze: "ABBA는 두 쌍의 부부였다: [[아그네타]]–비요른, [[안니프리드]]–베니.", point: "두 커플 모두 나중에 이혼." },
   { week: 11, type: "movie", abba: true, cloze: "아그네타의 성은 [[펠트스코그]](Fältskog), 안니프리드의 성은 [[륑스타드]](Lyngstad)다." },
-  { week: 11, type: "movie", abba: true, cloze: "안니프리드(애칭 [[프리다]])는 멤버 중 유일하게 [[노르웨이]]에서 태어났다." },
-  { week: 11, type: "movie", abba: true, cloze: "《맘마미아!》 영화에서 [[베니]]는 「Dancing Queen」 장면의 피아노 연주자로, [[비요른]]은 그리스 신으로 카메오 출연한다." },
 
   // ───────── 10주차 퍼시픽 하이츠 · 영화 ─────────
-  { week: 10, type: "movie", cloze: "《퍼시픽 하이츠》의 감독은 [[존 슐레진저]]이고, 음악은 한스 짐머가 맡았다." },
+  { week: 10, type: "movie", cloze: "카터는 [[포르셰]]를 타고 현금을 내보이며 부자처럼 행세한다." },
   { week: 10, type: "movie", cloze: "배경은 [[샌프란시스코]]의 퍼시픽 하이츠 지역에 있는 19세기 [[빅토리아]]풍 주택이다." },
   { week: 10, type: "movie", cloze: "집을 산 커플은 패티 파머([[멜라니 그리피스]])와 드레이크 굿맨(매튜 모딘)이다.", point: "두 사람은 결혼하지 않은 연인 사이." },
   { week: 10, type: "movie", cloze: "악덕 세입자 카터 헤이즈 역은 [[마이클 키튼]]이 맡았다." },
@@ -274,7 +269,7 @@ const CARDS = [
   { week: 10, type: "law", cloze: "보증금을 못 돌려받은 임차인은 법원에 [[임차권등기명령]]을 신청할 수 있고, 등기 후엔 이사해도 대항력·우선변제권이 유지된다." },
 
   // ───────── 11주차 맘마미아! · 영화 ─────────
-  { week: 11, type: "movie", cloze: "《맘마미아!》의 감독은 [[필리다 로이드]]이고, 1999년 동명 뮤지컬이 원작이다." },
+  { week: 11, type: "movie", cloze: "《맘마미아!》는 1999년 동명 [[뮤지컬]]이 원작이다." },
   { week: 11, type: "movie", cloze: "배경은 그리스의 가상의 섬 [[칼로카이리]]이고, 실제 촬영은 주로 [[스코펠로스]] 섬에서 했다.", point: "칼로카이리 = 그리스어로 '여름'" },
   { week: 11, type: "movie", cloze: "엄마 도나 셰리든 역은 [[메릴 스트립]], 딸 소피 역은 [[아만다 사이프리드]]다." },
   { week: 11, type: "movie", cloze: "소피는 [[20]]살이고, 약혼자 이름은 [[스카이]]다." },
@@ -317,7 +312,7 @@ const CARDS = [
   { week: 11, type: "law", cloze: "부양청구권은 [[일신전속권]]이라 상속·양도·포기할 수 없고 압류도 안 된다." },
 
   // ───────── 12주차 간 큰 가족 · 영화 ─────────
-  { week: 12, type: "movie", cloze: "《간 큰 가족》의 감독은 [[조명남]]이고, 2005년 6월 개봉해 약 159만 명이 봤다." },
+  { week: 12, type: "movie", cloze: "가족은 TV가 '[[통일방송]]' 한 채널만 나오게 묶어 아버지를 속인다." },
   { week: 12, type: "movie", cloze: "주인공 김노인(김중엽) 역은 [[신구]], 그의 아내(이연의) 역은 김수미다." },
   { week: 12, type: "movie", cloze: "김노인은 6·25 때 북에 [[아내]]와 [[딸]]을 두고 월남한 실향민이다." },
   { week: 12, type: "movie", cloze: "김노인은 [[간암]] 말기 판정을 받는다." },
@@ -366,7 +361,7 @@ const CARDS = [
   { week: 12, type: "law", gichul: true, cloze: "법률 용어로 알지 못하고 하는 것은 ([[선의]]), 알고 하는 것은 ([[악의]])다." },
 
   // ───────── 13주차 폭로 · 영화 ─────────
-  { week: 13, type: "movie", cloze: "《폭로》의 감독은 [[배리 레빈슨]]이고, 원작은 [[마이클 크라이튼]]의 1994년 소설이다." },
+  { week: 13, type: "movie", cloze: "톰의 변호사는 성희롱 사건 전문인 [[캐서린 알바레즈]]다." },
   { week: 13, type: "movie", cloze: "톰 샌더스 역은 [[마이클 더글라스]], 메레디스 존슨 역은 [[데미 무어]]다." },
   { week: 13, type: "movie", cloze: "배경은 [[시애틀]]의 IT 회사 [[디지컴]](DigiCom)이다." },
   { week: 13, type: "movie", cloze: "톰은 제조(생산) 부서 책임자로 승진을 기대했지만, 사장 자리는 그의 옛 [[연인]]이었던 메레디스에게 간다." },
@@ -403,7 +398,7 @@ const CARDS = [
   { week: 13, type: "law", cloze: "해고된 날부터 복직할 때까지의 [[미지급임금]]이나 손해배상은 사법적 구제(소송)로만 받을 수 있다." },
 
   // ───────── 14주차 미세스 다웃파이어 · 영화 ─────────
-  { week: 14, type: "movie", cloze: "《미세스 다웃파이어》의 감독은 [[크리스 콜럼버스]], 원작은 앤 파인의 소설 『Madame Doubtfire』다." },
+  { week: 14, type: "movie", cloze: "대니얼은 미란다의 가정부 구인 [[광고]]를 몰래 바꾸고, 이상한 지원자인 척 여러 번 전화한다." },
   { week: 14, type: "movie", cloze: "대니얼 힐러드 역은 [[로빈 윌리엄스]], 아내 미란다 역은 [[샐리 필드]]다." },
   { week: 14, type: "movie", cloze: "배경 도시는 [[샌프란시스코]]다." },
   { week: 14, type: "movie", cloze: "대니얼의 직업은 [[성우]]다. 대본 내용이 마음에 안 들어 일을 그만둔다." },
@@ -451,7 +446,7 @@ const CARDS = [
 ];
 
 const CARDS_W9 = [
-  { week: 9, type: "movie", cloze: "《12명의 성난 사람들》(1957)의 감독은 [[시드니 루멧]]이고, 레지널드 로즈의 TV극이 원작이다." },
+  { week: 9, type: "movie", cloze: "11번 배심원은 유럽 출신 [[시계공]]으로, 적법절차와 민주주의를 존중한다." },
   { week: 9, type: "movie", gichul: true, cloze: "주인공 8번 배심원([[헨리 폰다]])의 직업은 [[건축가]]다.", point: "족보: 주인공 직업 = 건축가. 이름(데이비스)은 마지막에야 나온다." },
   { week: 9, type: "movie", cloze: "피고인은 [[18]]세 빈민가 소년으로, [[아버지]]를 칼로 찔러 죽인 혐의를 받는다." },
   { week: 9, type: "movie", gichul: true, cloze: "유죄 평결이 나오면 소년은 반드시 [[사형]]이다. 평결은 [[만장일치]]여야 한다." },
@@ -504,7 +499,7 @@ const QUESTIONS_W9 = [
   { set: 4, week: 9, type: "movie", kind: "short", q: "《12명의 성난 사람들》에서 살인 흉기로 쓰인 칼의 종류는?", answers: ["잭나이프", "스위치블레이드", "접이식칼", "switchblade", "칼"], explain: "8번이 똑같은 칼을 사 와 흔한 칼임을 증명." },
   { set: 5, week: 9, type: "law", kind: "blank", q: "재판 중 알게 된 비밀을 누설한 배심원은 ( ) 이하 징역 또는 ( ) 원 이하 벌금에 처한다.", blanks: [["6개월", "6월", "6달"], ["300만", "3백만", "삼백만"]], explain: "금품수수는 3년/1000만, 청탁·협박한 사람은 2년/500만." },
   { set: 5, week: 9, type: "law", kind: "ox", q: "우리나라 국민참여재판에서 판사는 배심원 평결에 반드시 따라야 한다.", answers: ["X"], explain: "권고적 효력. 다르게 선고하면 판결문에 이유를 밝힌다." },
-  { set: 5, week: 9, type: "movie", kind: "short", q: "《12명의 성난 사람들》의 감독은?", answers: ["시드니루멧", "sidneylumet", "루멧"], explain: "1957년, 루멧의 장편 데뷔작." },
+  { set: 5, week: 9, type: "movie", kind: "short", q: "《12명의 성난 사람들》에서 두 번째 무기명 투표 때 처음으로 8번 편(무죄)에 선 배심원은 몇 번?", answers: ["9", "9번", "구번"], explain: "노인 배심원. 나중에 여자 증인의 안경 자국도 기억해 낸다." },
   { set: 6, week: 9, type: "movie", kind: "short", gichul: true, q: "《12명의 성난 사람들》 주인공의 직업은?", answers: ["건축가"], explain: "중간 족보 키워드." },
   { set: 6, week: 9, type: "law", kind: "blank", gichul: true, q: "사형·무기징역·무기금고 사건의 배심원은 ( )명, 그 외 사건은 ( )명이다.", blanks: [["9"], ["7"]], explain: "중간 족보 키워드: 9명 or 7명." },
   { set: 6, week: 9, type: "law", kind: "blank", gichul: true, q: "선정기일에 출석하지 못할 정당한 사유가 있으면 ( )를 제출하고, 그냥 안 나오면 ( ) 원 이하 과태료다.", blanks: [["불출석사유신고서", "불출석사유 신고서", "불출석신고서"], ["200만", "2백만", "이백만"]], explain: "중간 족보 키워드." },
@@ -513,7 +508,7 @@ const QUESTIONS_W9 = [
 ];
 WEEKS[9] = { title: "12명의 성난 사람들", en: "12 Angry Men", year: 1957, law: "배심제 · 참심제 · 국민참여재판" };
 
-/* 모의고사: 1~5세트 30문항(법 17 + 영화 9[ABBA 1 포함] + O/X 4), 6세트 = 족보 사진 문제, 7세트 = ABBA 집중.
+/* 모의고사: 1~5세트 30문항(법 17 + 영화 9[ABBA 1 포함] + O/X 4), 6세트 = 족보 사진 문제. ABBA 멤버는 1세트·족보 세트에 1문항씩.
    빈칸이 여러 개면 blanks: [[1번 정답과 허용 표기], [2번 …]] — 칸마다 따로 입력해요.
    anyOrder: true → 칸 순서가 바뀌어도 정답 처리(ABBA 멤버처럼 나열형) */
 const QUESTIONS = [
@@ -574,7 +569,7 @@ const QUESTIONS = [
   { set: 2, no: 22, week: 14, type: "movie", kind: "short", q: "《미세스 다웃파이어》에서 미란다의 새 남자친구 스튜 역의 배우는? (《맘마미아!》에도 나옴)", answers: ["피어스브로스넌", "piercebrosnan", "브로스넌"], explain: "《맘마미아!》의 샘 칼마이클." },
   { set: 2, no: 23, week: 12, type: "movie", kind: "short", q: "《간 큰 가족》에서 큰아들 명석의 빚을 받으러 왔다가 집에 눌러앉는 사채업자는?", answers: ["박상무", "상무"], explain: "성지루. 나중엔 통일부장관 차를 막고 상봉을 호소한다." },
   { set: 2, no: 24, week: 13, type: "movie", kind: "short", q: "《폭로》에서 톰을 돕는 익명 이메일의 발신자 이름은?", answers: ["afriend", "에이프렌드", "프렌드", "friend", "친구"], explain: "정체는 사내 변호사 스테파니 캐플런." },
-  { set: 2, no: 25, week: 11, type: "movie", kind: "short", abba: true, q: "ABBA는 어느 나라 출신 그룹인가?", answers: ["스웨덴", "sweden"], explain: "1972년 스톡홀름에서 결성. 안니프리드만 노르웨이 태생." },
+  { set: 2, no: 25, week: 11, type: "movie", kind: "short", q: "《맘마미아!》에서 도나가 섬에서 운영하는 것은?", answers: ["호텔", "숙소", "빌라도나", "펜션", "여관"], explain: "빌라 도나. 스카이가 호텔 웹사이트를 만든다. " },
   { set: 2, no: 26, week: 11, type: "law", kind: "ox", q: "인지를 하려면 행위능력이 있어야 한다.", answers: ["X"], explain: "의사능력만 있으면 되고 행위능력은 필요 없다." },
   { set: 2, no: 27, week: 13, type: "law", kind: "ox", q: "직장 내 성희롱은 회사 밖에서 일어나면 성립하지 않는다.", answers: ["X"], explain: "지위 이용·업무 관련성이 있으면 회사 안팎 상관없다." },
   { set: 2, no: 28, week: 11, type: "movie", kind: "ox", q: "《맘마미아!》의 결말에서 친자 확인 검사로 소피의 진짜 아빠가 밝혀진다.", answers: ["X"], explain: "세 남자 모두 '3분의 1씩 아빠'로 남기로 한다." },
@@ -606,7 +601,7 @@ const QUESTIONS = [
   { set: 3, no: 22, week: 14, type: "movie", kind: "short", q: "《미세스 다웃파이어》에서 대니얼의 분장을 도와준 형의 이름은?", answers: ["프랭크", "frank"], explain: "분장사. 파트너 잭과 함께 도와준다." },
   { set: 3, no: 23, week: 10, type: "movie", kind: "short", q: "《퍼시픽 하이츠》에서 카터 헤이즈의 진짜 이름은?", answers: ["제임스댄포스", "jamesdanforth", "댄포스"], explain: "진짜 카터 헤이즈의 신분을 훔쳤다." },
   { set: 3, no: 24, week: 14, type: "movie", kind: "short", q: "《미세스 다웃파이어》에서 정체가 들통나는 계기가 된 응급처치는?", answers: ["하임리히법", "하임리히", "하임리크법"], explain: "후추 알레르기로 목이 막힌 스튜를 구하다 가면이 벗겨진다." },
-  { set: 3, no: 25, week: 11, type: "movie", kind: "short", abba: true, q: "ABBA 멤버 중 유일하게 노르웨이에서 태어난 사람은?", answers: ["안니프리드", "애니프리드", "프리다", "아니프리드", "안니프리드륑스타드", "annifrid", "frida"], explain: "Anni-Frid Lyngstad, 애칭 프리다. 베니의 아내였다." },
+  { set: 3, no: 25, week: 11, type: "movie", kind: "short", q: "《미세스 다웃파이어》에서 스튜가 가진 알레르기는?", answers: ["후추", "후추알레르기", "고추", "카이엔페퍼"], explain: "대니얼이 음식에 뿌렸다가 하임리히법으로 구하며 정체가 드러난다. " },
   { set: 3, no: 26, week: 11, type: "law", kind: "ox", q: "인지는 그 자의 출생 시에 소급하여 효력이 생긴다.", answers: ["O"], explain: "단, 제3자가 취득한 권리는 해하지 못한다." },
   { set: 3, no: 27, week: 13, type: "law", kind: "ox", q: "원하지 않는 성적 언동은 반복되어야만 성희롱이 성립한다.", answers: ["X"], explain: "단 한 번이라도 정도가 심하면 성립." },
   { set: 3, no: 28, week: 12, type: "movie", kind: "ox", q: "《간 큰 가족》의 이산가족 상봉 장면은 금강산에서 이뤄진다.", answers: ["O"], explain: "한국 영화 최초로 금강산에서 촬영." },
@@ -634,11 +629,11 @@ const QUESTIONS = [
   { set: 4, no: 18, week: 10, type: "movie", kind: "short", q: "《퍼시픽 하이츠》에서 이사를 나가게 되는 일본인 노부부 세입자의 성은?", answers: ["와타나베", "watanabe"], explain: "카터의 바퀴벌레 때문에 떠난다." },
   { set: 4, no: 19, week: 11, type: "movie", kind: "short", q: "《맘마미아!》에서 아빠 후보 중 건축가는 누구?", answers: ["샘", "샘칼마이클", "sam", "샘카마이클"], explain: "피어스 브로스넌. 마지막에 도나와 결혼한다." },
   { set: 4, no: 20, week: 12, type: "movie", kind: "blank", q: "《간 큰 가족》에서 김노인의 유산은 ( ) 원이다.", answers: ["50억", "오십억"], explain: "통일 안 되면 통일부로." },
-  { set: 4, no: 21, week: 13, type: "movie", kind: "short", q: "《폭로》의 원작 소설 작가는?", answers: ["마이클크라이튼", "michaelcrichton", "크라이튼"], explain: "《쥬라기 공원》 작가. 감독은 배리 레빈슨." },
+  { set: 4, no: 21, week: 13, type: "movie", kind: "short", q: "《폭로》에서 톰을 대리한 성희롱 전문 변호사의 이름은?", answers: ["캐서린알바레즈", "알바레즈", "catherinealvarez"], explain: "'A Friend' 이메일이 소개해 줬다. " },
   { set: 4, no: 22, week: 14, type: "movie", kind: "short", q: "《미세스 다웃파이어》의 막내딸 이름은?", answers: ["나탈리", "natalie"], explain: "리디아(14), 크리스(12), 나탈리(5)." },
   { set: 4, no: 23, week: 13, type: "movie", kind: "short", q: "《폭로》에서 생산 불량이 난 제품은?", answers: ["CD-ROM", "cdrom", "시디롬", "cd롬", "cdrom드라이브", "시디롬드라이브"], explain: "메레디스가 말레이시아 공장의 사양을 바꾼 탓." },
-  { set: 4, no: 24, week: 11, type: "movie", kind: "short", q: "《맘마미아!》의 감독은?", answers: ["필리다로이드", "phyllidalloyd", "로이드"], explain: "1999년 뮤지컬 연출가이기도 하다." },
-  { set: 4, no: 25, week: 11, type: "movie", kind: "blank", abba: true, q: "ABBA에서 곡을 쓴 두 남자 멤버는 ( )와 ( )이다.", blanks: [["비요른", "비에른", "비욘", "비외른", "bjorn", "björn", "비요른울바에우스"], ["베니", "benny", "베니안데르손", "베니앤더슨"]], anyOrder: true, explain: "Björn Ulvaeus · Benny Andersson. 《맘마미아!》 음악도 이 둘이 만들었다." },
+  { set: 4, no: 24, week: 11, type: "movie", kind: "short", q: "《맘마미아!》에서 섬에 온 세 아빠 후보가 처음 숨은 곳은? (동물 우리)", answers: ["염소우리", "염소", "염소집", "염소축사"], explain: "도나가 그 안을 들여다보다 옛 연인들을 발견한다. " },
+  { set: 4, no: 25, week: 11, type: "movie", kind: "short", q: "《폭로》에서 메레디스가 생산 사양을 바꾼 CD-ROM 공장이 있는 나라는?", answers: ["말레이시아", "malaysia"], explain: "그 탓에 불량이 났는데 톰에게 책임을 씌우려 했다. " },
   { set: 4, no: 26, week: 11, type: "law", kind: "ox", q: "입양되면 양자의 입양 전 친족관계는 종료한다.", answers: ["X"], explain: "일반입양은 존속. 종료되는 건 친양자." },
   { set: 4, no: 27, week: 12, type: "law", kind: "ox", q: "태아는 상속순위에 관하여 이미 출생한 것으로 본다.", answers: ["O"], explain: "동시존재의 원칙의 예외." },
   { set: 4, no: 28, week: 13, type: "movie", kind: "ox", q: "《폭로》의 결말에서 톰 샌더스가 새 책임자로 승진한다.", answers: ["X"], explain: "스테파니 캐플런이 책임자가 되고 톰은 2인자." },
@@ -663,14 +658,14 @@ const QUESTIONS = [
   { set: 5, no: 15, week: 13, type: "law", kind: "blank", q: "중앙노동위원회 재심판정에도 이의가 있으면 재심판정서를 받은 날부터 ( )일 이내에 행정소송을 제기한다.", answers: ["15", "15일", "십오"], explain: "3개월 → 10일 → 15일 순서로 외우기." },
   { set: 5, no: 16, week: 14, type: "law", kind: "blank", q: "혼인의 실질적 요건: 혼인의사의 합치, 혼인적령(만 18세), 근친혼이 아닐 것, ( )이 아닐 것.", answers: ["중혼"], explain: "일부일처제. 재혼금지기간(6월)은 삭제." },
   { set: 5, no: 17, week: 14, type: "law", kind: "blank", q: "이혼하면 자녀를 직접 양육하지 않는 부모 중 일방은 ( )을 가진다.", answers: ["면접교섭권", "면접교섭"], explain: "친권자·양육자는 협의, 안 되면 가정법원." },
-  { set: 5, no: 18, week: 10, type: "movie", kind: "short", q: "《퍼시픽 하이츠》의 감독은?", answers: ["존슐레진저", "johnschlesinger", "슐레진저"], explain: "음악 한스 짐머." },
+  { set: 5, no: 18, week: 10, type: "movie", kind: "short", q: "《퍼시픽 하이츠》에서 카터를 보석으로 빼 준 부유한 과부의 이름은?", answers: ["플로렌스피터스", "플로렌스", "florencepeters", "피터스"], explain: "카터의 다음 사기 표적이었다. " },
   { set: 5, no: 19, week: 11, type: "movie", kind: "short", q: "《맘마미아!》에서 빌 앤더슨의 출신 국가는?", answers: ["스웨덴", "sweden"], explain: "여행작가·선원. 배우 스텔란 스카스가드도 스웨덴인." },
   { set: 5, no: 20, week: 12, type: "movie", kind: "short", q: "《간 큰 가족》에서 북의 딸 대신 상봉장에 나와 딸 역할을 한 사람은 딸의 누구?", answers: ["외사촌", "외사촌언니", "사촌"], explain: "딸은 용천 폭발사고로 이미 사망." },
   { set: 5, no: 21, week: 13, type: "movie", kind: "short", q: "《폭로》에서 회사가 톰을 전보시키려 한 곳은?", answers: ["텍사스", "texas", "오스틴"], explain: "합병을 지키려고 조용히 처리하려 했다." },
   { set: 5, no: 22, week: 14, type: "movie", kind: "short", q: "《미세스 다웃파이어》에서 대니얼이 다웃파이어로 진행해 성공한 어린이 프로그램 이름은?", answers: ["유페지니아의집", "euphegeniashouse", "유페지니아하우스"], explain: "방송국 사장 런디가 기회를 줬다." },
   { set: 5, no: 23, week: 14, type: "movie", kind: "blank", q: "《미세스 다웃파이어》에서 법원은 대니얼에게 ( )개월 안에 안정된 직장과 집을 마련하라는 조건을 건다.", answers: ["3", "3개월", "삼"], explain: "그 전까지는 매주 토요일 면접만." },
   { set: 5, no: 24, week: 13, type: "movie", kind: "short", q: "《폭로》의 회사 이름은?", answers: ["디지컴", "digicom"], explain: "시애틀의 IT 회사. 합병을 앞두고 있었다." },
-  { set: 5, no: 25, week: 11, type: "movie", kind: "short", abba: true, q: "ABBA가 1974년 유로비전 송 콘테스트에서 우승한 곡은?", answers: ["Waterloo", "워털루", "워터루"], explain: "이 우승으로 세계적인 그룹이 됐다." },
+  { set: 5, no: 25, week: 11, type: "movie", kind: "short", q: "《간 큰 가족》에서 북의 딸이 죽은 사고는? (○○ 폭발사고)", answers: ["용천", "용천폭발사고", "용천역폭발사고"], explain: "그래서 딸의 외사촌이 대신 상봉장에 나왔다. " },
   { set: 5, no: 26, week: 10, type: "law", kind: "ox", q: "기간을 1년으로 정한 주택임대차에서 임차인은 1년의 기간이 유효함을 주장할 수 있다.", answers: ["O"], explain: "2년 미만 기간의 유효 주장은 임차인만 가능." },
   { set: 5, no: 27, week: 12, type: "law", kind: "ox", q: "유언은 대리인을 통해서도 할 수 있다.", answers: ["X"], explain: "유언의 대리는 허용되지 않는다." },
   { set: 5, no: 28, week: 10, type: "movie", kind: "ox", q: "《퍼시픽 하이츠》의 패티와 드레이크는 결혼한 부부다.", answers: ["X"], explain: "결혼하지 않은 연인. 함께 집을 샀다." },
@@ -697,18 +692,6 @@ const QUESTIONS = [
   { set: 6, no: 17, week: 13, type: "law", kind: "blank", gichul: true, q: "해고 통지는 반드시 ( )으로 할 것.", answers: ["서면", "문서"], explain: "정당한 해고의 요건." },
 
   // ── 7세트: ABBA 집중 ──
-  { set: 7, no: 1, week: 11, type: "movie", kind: "blank", abba: true, q: "아바(ABBA)의 멤버 이름을 모두 쓰시오: ( ), ( ), ( ), ( )", blanks: [["앙네타", "아그네타", "아그네사", "애그니사", "아그네따", "agnetha"], ["안니프리드", "애니프리드", "아니프리드", "프리다", "annifrid", "frida"], ["비요른", "비에른", "비욘", "비외른", "bjorn", "björn"], ["베니", "benny"]], anyOrder: true, explain: "앙네타(아그네타) · 안니프리드 · 비요른 · 베니." },
-  { set: 7, no: 2, week: 11, type: "movie", kind: "short", abba: true, q: "ABBA라는 이름은 멤버 이름의 무엇을 따서 만들었나?", answers: ["첫글자", "앞글자", "이니셜", "머리글자", "첫자", "첫알파벳"], explain: "Agnetha · Björn · Benny · Anni-Frid → A-B-B-A." },
-  { set: 7, no: 3, week: 11, type: "movie", kind: "short", abba: true, q: "금발의 여성 보컬로, 비요른과 부부였던 멤버의 이름은?", answers: ["앙네타", "아그네타", "아그네사", "애그니사", "아그네따", "agnetha", "아그네타펠트스코그", "앙네타펠트스코그"], explain: "Agnetha Fältskog(펠트스코그)." },
-  { set: 7, no: 4, week: 11, type: "movie", kind: "short", abba: true, q: "갈색 머리 여성 보컬로, 베니와 부부였던 멤버의 이름은?", answers: ["안니프리드", "애니프리드", "아니프리드", "프리다", "annifrid", "frida", "안니프리드륑스타드"], explain: "Anni-Frid Lyngstad(륑스타드), 애칭 프리다." },
-  { set: 7, no: 5, week: 11, type: "movie", kind: "short", abba: true, q: "아그네타와 부부였던 기타·작곡 담당 남자 멤버는?", answers: ["비요른", "비에른", "비욘", "비외른", "bjorn", "björn", "비요른울바에우스"], explain: "Björn Ulvaeus(울바에우스)." },
-  { set: 7, no: 6, week: 11, type: "movie", kind: "short", abba: true, q: "안니프리드와 부부였던 건반·작곡 담당 남자 멤버는?", answers: ["베니", "benny", "베니안데르손", "베니앤더슨"], explain: "Benny Andersson(안데르손)." },
-  { set: 7, no: 7, week: 11, type: "movie", kind: "short", abba: true, q: "아그네타의 성(family name)은?", answers: ["펠트스코그", "fältskog", "faltskog", "펠츠코그", "팰트스코그"], explain: "Agnetha Fältskog." },
-  { set: 7, no: 8, week: 11, type: "movie", kind: "short", abba: true, q: "안니프리드의 성(family name)은?", answers: ["륑스타드", "lyngstad", "링스타드", "륑스타", "링스태드"], explain: "Anni-Frid Lyngstad." },
-  { set: 7, no: 9, week: 11, type: "movie", kind: "short", abba: true, q: "ABBA가 결성된 도시는? (1972년)", answers: ["스톡홀름", "stockholm"], explain: "스웨덴의 수도." },
-  { set: 7, no: 10, week: 11, type: "movie", kind: "short", abba: true, q: "《맘마미아!》에서 「Dancing Queen」 장면에 피아노 연주자로 카메오 출연한 ABBA 멤버는?", answers: ["베니", "benny", "베니안데르손"], explain: "비요른은 그리스 신으로 카메오." },
-  { set: 7, no: 11, week: 11, type: "movie", kind: "ox", abba: true, q: "ABBA의 네 멤버는 모두 스웨덴에서 태어났다.", answers: ["X"], explain: "안니프리드는 노르웨이 태생(스웨덴에서 자람)." },
-  { set: 7, no: 12, week: 11, type: "movie", kind: "ox", abba: true, q: "ABBA에서 주로 노래(리드 보컬)를 한 건 두 여성 멤버다.", answers: ["O"], explain: "곡은 비요른·베니가 썼다." }
 ];
 
 /* 줄거리: 영화별 기본 정보 · 등장인물 · 장면 순서 · 알아둘 점 · 수업 포인트 */
@@ -847,7 +830,7 @@ const ui = {
 };
 
 const SET_IDS = [...new Set(QUESTIONS.map(q => q.set))].sort((a, b) => a - b);
-const SET_NAMES = { 6: "★ 족보", 7: "♪ ABBA" };
+const SET_NAMES = { 6: "★ 족보" };
 function setName(n) { return SET_NAMES[n] || n + "세트"; }
 function gichulTag(g) { return g ? '<span class="tag gichul">★ 기출</span>' : ""; }
 function weekLabel(w) { return w + "주차"; }
@@ -900,24 +883,23 @@ function renderHome() {
       <div class="row" style="margin-top:12px">
         <button class="btn primary" id="goGichul">★ 기출 카드 ${gKnown}/${gTotal}</button>
         <button class="btn" id="goGichulSet">족보 세트 풀기</button>
-        <button class="btn" id="goAbbaSet">♪ ABBA 세트</button>
+
       </div>
     </div>
     <h2>♪ ABBA 멤버 (무조건 출제)</h2>
     <div class="abba">${ABBA.map(m => `<div class="m"><b>${esc(m.ko)}</b><span class="en">${esc(m.en)}</span><div class="d">${esc(m.alt)} · ${esc(m.role)}</div><div class="d">${esc(m.born)} · ${esc(m.pair)}</div></div>`).join("")}</div>
-    <p class="abba-hint">족보 표기: <b>앙네타, 안니프리드, 비요른, 베니</b> · ABBA = 네 사람 이름 첫 글자 · 스웨덴, 1974 유로비전 「Waterloo」 우승</p>
+    <p class="abba-hint">족보 표기: <b>앙네타, 안니프리드, 비요른, 베니</b> · ABBA = 네 사람 이름 첫 글자</p>
     <div class="row" style="margin-top:8px"><button class="btn" id="goAbbaCards">ABBA 카드 외우기</button></div>
     <h2>주차별 단어장</h2>
     <div class="panel weeks">${weeks}</div>
     <h2>모의고사 최고 점수</h2>
     <div class="sets">${sets}</div>
-    <p class="note" style="margin-top:18px">모의고사 1~5세트는 33~34문항(강의자료 빈칸 위주 + 영화 + O/X, 세트마다 ABBA 1문항), 족보 세트와 ABBA 세트는 따로 있어요. 빈칸이 여러 개인 문제는 칸마다 따로 입력해요.<br>진도와 점수는 이 기기의 브라우저에만 저장돼요.</p>
+    <p class="note" style="margin-top:18px">모의고사 1~5세트는 33~34문항(강의자료 빈칸 위주 + 영화 + O/X), 족보 사진 문제는 족보 세트에 따로 있어요. 감독 이름은 안 나온다고 해서 뺐어요. 빈칸이 여러 개인 문제는 칸마다 따로 입력해요.<br>진도와 점수는 이 기기의 브라우저에만 저장돼요.</p>
     <h2>시험 범위</h2>
     <div class="panel"><ul class="plain">${Object.keys(WEEKS).map(w => `<li><b>${w}주차</b> 《${esc(WEEKS[w].title)}》(${WEEKS[w].year}) — 영화 + 강의자료(${esc(WEEKS[w].law)})</li>`).join("")}</ul></div>`;
   $("#goWrong").onclick = () => { ui.cards.kind = "wrong"; ui.cards.i = 0; ui.cards.order = null; go("cards"); };
   $("#goGichul").onclick = () => { Object.assign(ui.cards, { kind: "all", week: "all", gichulOnly: true, i: 0, order: null, flipped: false }); go("cards"); };
   $("#goGichulSet").onclick = () => { ui.exam.set = 6; ui.exam.res = {}; ui.exam.retry = false; go("exam"); };
-  $("#goAbbaSet").onclick = () => { ui.exam.set = 7; ui.exam.res = {}; ui.exam.retry = false; go("exam"); };
   $("#goAbbaCards").onclick = () => { Object.assign(ui.cards, { kind: "abba", week: "all", gichulOnly: false, i: 0, order: null, flipped: false }); go("cards"); };
   view.querySelectorAll("[data-set]").forEach(b => b.onclick = () => { ui.exam.set = +b.dataset.set; ui.exam.res = {}; ui.exam.retry = false; go("exam"); });
 }
@@ -1078,7 +1060,7 @@ function renderExam() {
   view.innerHTML = `
     <h2>모의고사</h2>
     <div class="seg" style="max-width:100%">${setBtns}</div>
-    <p class="small muted" style="margin:8px 0 12px">${e.set === 6 ? "족보 사진에 나온 문제 그대로 + 중간 족보의 12명의 성난 사람들 키워드예요. " : e.set === 7 ? "ABBA 멤버 이름은 무조건 나온다고 해서 따로 모았어요. 다 맞을 때까지 반복! " : ""}${all.length}문항 · 영화 ${mv} / 법 ${all.length - mv} · 빈칸·단답 ${all.length - oxN} + O/X ${oxN}. 답을 쓰고 Enter 또는 '확인', O/X는 버튼을 누르면 바로 채점돼요. '정답 보기'는 틀린 것으로 기록돼요.</p>
+    <p class="small muted" style="margin:8px 0 12px">${e.set === 6 ? "족보 사진에 나온 문제 그대로 + 중간 족보의 12명의 성난 사람들 키워드예요. " : ""}${all.length}문항 · 영화 ${mv} / 법 ${all.length - mv} · 빈칸·단답 ${all.length - oxN} + O/X ${oxN}. 답을 쓰고 Enter 또는 '확인', O/X는 버튼을 누르면 바로 채점돼요. '정답 보기'는 틀린 것으로 기록돼요.</p>
     <div class="timer">
       <span class="clock ${e.sec <= 720 ? "late" : ""}" id="clock" aria-live="off">${fmt(e.sec)}</span>
       <div class="row">
